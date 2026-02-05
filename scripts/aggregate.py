@@ -62,7 +62,10 @@ def fetch_rss(source: dict, max_items: int = 10) -> list[dict]:
     """Fetch items from an RSS feed."""
     stories = []
 
-    feed = feedparser.parse(source["url"])
+    # Fetch with proper headers (some feeds block default feedparser UA)
+    headers = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36"}
+    resp = requests.get(source["url"], headers=headers, timeout=10)
+    feed = feedparser.parse(resp.text)
 
     for entry in feed.entries[:max_items]:
         # Get published date

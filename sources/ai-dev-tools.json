@@ -11,13 +11,6 @@
       "notes": "Filter top stories for AI/dev tool relevance"
     },
     {
-      "name": "The Rundown AI",
-      "type": "rss",
-      "url": "https://www.therundown.ai/feed",
-      "priority": 2,
-      "notes": "Daily AI newsletter, 2M+ subscribers"
-    },
-    {
       "name": "TechCrunch AI",
       "type": "rss",
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
@@ -25,11 +18,25 @@
       "notes": "Breaking AI news from major tech outlet"
     },
     {
-      "name": "Future Tools News",
-      "type": "scrape",
-      "url": "https://www.futuretools.io/news",
-      "priority": 3,
-      "notes": "Matt Wolfe's aggregated AI news"
+      "name": "MIT Tech Review",
+      "type": "rss",
+      "url": "https://www.technologyreview.com/feed/",
+      "priority": 2,
+      "notes": "In-depth AI and tech coverage"
+    },
+    {
+      "name": "VentureBeat AI",
+      "type": "rss",
+      "url": "https://venturebeat.com/category/ai/feed/",
+      "priority": 2,
+      "notes": "Enterprise AI and startup news"
+    },
+    {
+      "name": "The Verge AI",
+      "type": "rss",
+      "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "priority": 2,
+      "notes": "Consumer-focused AI news"
     },
     {
       "name": "Reddit r/LocalLLaMA",
