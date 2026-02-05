@@ -1,0 +1,31 @@
+{
+  "tts": {
+    "provider": "google",
+    "google": {
+      "voice_1": {
+        "name": "en-US-Neural2-D",
+        "speaking_rate": 1.05,
+        "pitch": 0
+      },
+      "voice_2": {
+        "name": "en-US-Neural2-F",
+        "speaking_rate": 1.0,
+        "pitch": 0
+      }
+    }
+  },
+  "output": {
+    "directory": "output",
+    "audio_format": "mp3"
+  },
+  "rss": {
+    "title": "My Daily AI Briefing",
+    "description": "A daily podcast covering the latest in AI development tools",
+    "base_url": "https://YOUR_GITHUB_USERNAME.github.io/my-daily-podcast"
+  },
+  "llm": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-4-20250514",
+    "max_tokens": 4096
+  }
+}

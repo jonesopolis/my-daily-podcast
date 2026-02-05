@@ -1,0 +1,28 @@
+# Output files (generated podcasts)
+output/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# API keys and credentials
+.env
+*.json
+!config/*.json
+!sources/*.json
+
+# Google Cloud credentials
+*-credentials.json
+service-account*.json
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp

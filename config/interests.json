@@ -1,0 +1,15 @@
+{
+  "interests": [
+    {
+      "id": "ai-dev-tools",
+      "name": "AI Development Tools",
+      "description": "Latest news on AI coding assistants, developer tools, and AI-powered development workflows",
+      "sources_file": "sources/ai-dev-tools.json",
+      "podcast_style": {
+        "duration_minutes": 7,
+        "hosts": ["Alex", "Sam"],
+        "tone": "casual but informative, like two tech friends catching up"
+      }
+    }
+  ]
+}

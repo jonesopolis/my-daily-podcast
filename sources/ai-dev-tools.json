@@ -1,0 +1,53 @@
+{
+  "topic": "ai-dev-tools",
+  "last_updated": "2026-02-04",
+  "sources": [
+    {
+      "name": "Hacker News",
+      "type": "api",
+      "url": "https://hacker-news.firebaseio.com/v0/topstories.json",
+      "filter_keywords": ["AI", "GPT", "Claude", "Copilot", "LLM", "coding", "developer", "agent", "MCP", "cursor", "windsurf"],
+      "priority": 1,
+      "notes": "Filter top stories for AI/dev tool relevance"
+    },
+    {
+      "name": "The Rundown AI",
+      "type": "rss",
+      "url": "https://www.therundown.ai/feed",
+      "priority": 2,
+      "notes": "Daily AI newsletter, 2M+ subscribers"
+    },
+    {
+      "name": "TechCrunch AI",
+      "type": "rss",
+      "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "priority": 2,
+      "notes": "Breaking AI news from major tech outlet"
+    },
+    {
+      "name": "Future Tools News",
+      "type": "scrape",
+      "url": "https://www.futuretools.io/news",
+      "priority": 3,
+      "notes": "Matt Wolfe's aggregated AI news"
+    },
+    {
+      "name": "Reddit r/LocalLLaMA",
+      "type": "reddit",
+      "subreddit": "LocalLLaMA",
+      "sort": "hot",
+      "limit": 10,
+      "priority": 3,
+      "notes": "Community discussions on local AI models"
+    },
+    {
+      "name": "Reddit r/MachineLearning",
+      "type": "reddit",
+      "subreddit": "MachineLearning",
+      "sort": "hot",
+      "limit": 10,
+      "priority": 3,
+      "notes": "Technical ML community"
+    }
+  ]
+}
